@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Website</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-title">
+            <h1>Feedback Form</h1>
+        </div>
+    </header>
+    
+    <form action="/submit" method="post">
+        
+        <label for="name" class="form">Name</label>
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter your name"
+            required
+            >
+
+        <label for="email" class="form">E-mail</label>
+        <input
+            type="text"
+            id="email"
+            placeholder="loremipsum@gmail.com"
+            required
+            >
+
+        <label for="subject" class="form">Subject</label>
+        <input
+            type="text"
+            id="subject"
+            placeholder="Enter subject"
+            required
+            >
+
+        <label for="message" class="form">Message</label>
+        <textarea
+            id="message"
+            name="message"
+            rows="7"
+            placeholder="Please tell me about you thoughts!"
+            required
+            >
+        </textarea>
+
+        <button type="submit" class="form">
+            Submit
+        </button>
+    </form>
+</body>
+</html>
